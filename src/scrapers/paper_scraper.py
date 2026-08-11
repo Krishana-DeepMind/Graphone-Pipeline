@@ -122,6 +122,12 @@ class PaperScraper(BaseScraper):
                 summary = entry.find("summary")
                 abstract = summary.get_text(strip=True) if summary else ""
                 
+                # Extract GitHub URL if present in abstract
+                github_url = None
+                github_match = re.search(r"(https?://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", abstract)
+                if github_match:
+                    github_url = github_match.group(1).rstrip('.')
+                
                 record = {
                     "schemaVersion": "1.0",
                     "recordType": "RESEARCH_PAPER",
@@ -133,8 +139,8 @@ class PaperScraper(BaseScraper):
                         "title": title,
                         "authors": authors,
                         "paper_url": paper_url,
-                        "github_url": None,     # Will be enriched later
-                        "github_stars": None,   # Will be enriched later
+                        "github_url": github_url,     # Enriched from abstract
+                        "github_stars": None,   # Will be fetched later
                         "published_date": published_date,
                         "abstract": abstract[:500],  # Truncate long abstracts
                     },

@@ -1,0 +1,5847 @@
+[
+  {
+    "rawName": "Casetext",
+    "canonicalName": "Casetext",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Checkr",
+    "canonicalName": "Checkr",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Caper",
+    "canonicalName": "Caper",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scale AI",
+    "canonicalName": "Scale AI",
+    "confidence": 1.0,
+    "source": "Y Combinator",
+    "method": "exact"
+  },
+  {
+    "rawName": "iSono Health",
+    "canonicalName": "iSono Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mashgin",
+    "canonicalName": "Mashgin",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tara AI",
+    "canonicalName": "Tara AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zeitview",
+    "canonicalName": "Zeitview",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Akido Labs",
+    "canonicalName": "Akido Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Qventus",
+    "canonicalName": "Qventus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OpenCurriculum",
+    "canonicalName": "OpenCurriculum",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Forward",
+    "canonicalName": "Forward",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Qokedas",
+    "canonicalName": "Qokedas",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "herdr",
+    "canonicalName": "herdr",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Conifer",
+    "canonicalName": "Conifer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Experiential Labs",
+    "canonicalName": "Experiential Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Billow AI Labs",
+    "canonicalName": "Billow AI Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "hardware intelligence",
+    "canonicalName": "hardware intelligence",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "hiloop",
+    "canonicalName": "hiloop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dawn Industries",
+    "canonicalName": "Dawn Industries",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OneCLI",
+    "canonicalName": "OneCLI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Locke",
+    "canonicalName": "Locke",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Hebbian Robotics",
+    "canonicalName": "Hebbian Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Agent FM",
+    "canonicalName": "Agent FM",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dock",
+    "canonicalName": "Dock",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Palisade",
+    "canonicalName": "Palisade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lamb Labs",
+    "canonicalName": "Lamb Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Decawork",
+    "canonicalName": "Decawork",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Axelrod",
+    "canonicalName": "Axelrod",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Gamgee",
+    "canonicalName": "Gamgee",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Marengo",
+    "canonicalName": "Marengo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Executor",
+    "canonicalName": "Executor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Last Accounting Company",
+    "canonicalName": "Last Accounting Company",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pacific",
+    "canonicalName": "Pacific",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Luca IQ",
+    "canonicalName": "Luca IQ",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Financial Datasets",
+    "canonicalName": "Financial Datasets",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Isengard Industries Inc",
+    "canonicalName": "Isengard Industries Inc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fabraix",
+    "canonicalName": "Fabraix",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vendo",
+    "canonicalName": "Vendo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Click",
+    "canonicalName": "Click",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Whitespace",
+    "canonicalName": "Whitespace",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Orvixo",
+    "canonicalName": "Orvixo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ooak Data",
+    "canonicalName": "Ooak Data",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bloomy",
+    "canonicalName": "Bloomy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cerenovus",
+    "canonicalName": "Cerenovus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Traceforce",
+    "canonicalName": "Traceforce",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Definite",
+    "canonicalName": "Definite",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Alkera AI",
+    "canonicalName": "Alkera AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "screenpipe",
+    "canonicalName": "screenpipe",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Touchmark",
+    "canonicalName": "Touchmark",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Glen",
+    "canonicalName": "Glen",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Audun",
+    "canonicalName": "Audun",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "COACH",
+    "canonicalName": "COACH",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Alloovium",
+    "canonicalName": "Alloovium",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bizmark",
+    "canonicalName": "Bizmark",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Riften",
+    "canonicalName": "Riften",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Buildbox",
+    "canonicalName": "Buildbox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RealPact",
+    "canonicalName": "RealPact",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Instaplay",
+    "canonicalName": "Instaplay",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "IMPACT Drones",
+    "canonicalName": "IMPACT Drones",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Insurf",
+    "canonicalName": "Insurf",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Jcode",
+    "canonicalName": "Jcode",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Speko",
+    "canonicalName": "Speko",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Synapse Semiconductor",
+    "canonicalName": "Synapse Semiconductor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Understudy Labs",
+    "canonicalName": "Understudy Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Maingen",
+    "canonicalName": "Maingen",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Enact",
+    "canonicalName": "Enact",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zomma",
+    "canonicalName": "Zomma",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Olam Labs",
+    "canonicalName": "Olam Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Erinys",
+    "canonicalName": "Erinys",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kebra",
+    "canonicalName": "Kebra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Proprio Robotics",
+    "canonicalName": "Proprio Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "rekursiv.ai",
+    "canonicalName": "rekursiv.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Enjamb Labs",
+    "canonicalName": "Enjamb Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Trident",
+    "canonicalName": "Trident",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Uno Wallet",
+    "canonicalName": "Uno Wallet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pops",
+    "canonicalName": "Pops",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Degla Inc",
+    "canonicalName": "Degla Inc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Keyframe Labs",
+    "canonicalName": "Keyframe Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "StableBrowse",
+    "canonicalName": "StableBrowse",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Superlog",
+    "canonicalName": "Superlog",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "GodHands",
+    "canonicalName": "GodHands",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Light Anchor",
+    "canonicalName": "Light Anchor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zenbu",
+    "canonicalName": "Zenbu",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Twolabs",
+    "canonicalName": "Twolabs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Instance",
+    "canonicalName": "Instance",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Illume Labs",
+    "canonicalName": "Illume Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Shofo",
+    "canonicalName": "Shofo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Carrot Labs",
+    "canonicalName": "Carrot Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Poth Labs",
+    "canonicalName": "Poth Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cova",
+    "canonicalName": "Cova",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Inth",
+    "canonicalName": "Inth",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Foreman",
+    "canonicalName": "Foreman",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Servo7",
+    "canonicalName": "Servo7",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Datoric",
+    "canonicalName": "Databricks",
+    "confidence": 0.706,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Voxel Energy",
+    "canonicalName": "Voxel Energy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Archal",
+    "canonicalName": "Archal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bubble Lab",
+    "canonicalName": "Bubble Lab",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sitefire",
+    "canonicalName": "Sitefire",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ressl AI",
+    "canonicalName": "Ressl AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Revion",
+    "canonicalName": "Revion",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fenrock AI",
+    "canonicalName": "Fenrock AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Assemble",
+    "canonicalName": "Assemble",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Visibl Semiconductors",
+    "canonicalName": "Visibl Semiconductors",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Seeing Systems",
+    "canonicalName": "Seeing Systems",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Instinct",
+    "canonicalName": "Instinct",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "IncidentFox",
+    "canonicalName": "IncidentFox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rapidfolio",
+    "canonicalName": "Rapidfolio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RamAIn",
+    "canonicalName": "RamAIn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Piris Labs",
+    "canonicalName": "Piris Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "10x Science",
+    "canonicalName": "10x Science",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Imperfect",
+    "canonicalName": "Imperfect",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Linzumi",
+    "canonicalName": "Linzumi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ndea",
+    "canonicalName": "Ndea",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rivet",
+    "canonicalName": "Rivet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Openroll",
+    "canonicalName": "Openroll",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "LunaBill",
+    "canonicalName": "LunaBill",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Axial",
+    "canonicalName": "Axial",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "DiligenceSquared",
+    "canonicalName": "DiligenceSquared",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Layers",
+    "canonicalName": "Layers",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Boom AI",
+    "canonicalName": "Boom AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lemma",
+    "canonicalName": "Lemma",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Perseus",
+    "canonicalName": "Perseus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Specific",
+    "canonicalName": "Specific",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Primer",
+    "canonicalName": "Primer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sourcebot",
+    "canonicalName": "Sourcebot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Aside",
+    "canonicalName": "Aside",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Imagine AI",
+    "canonicalName": "Imagine AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anto Biosciences",
+    "canonicalName": "Anto Biosciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Patent Watch",
+    "canonicalName": "Patent Watch",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cortex AI",
+    "canonicalName": "Cortex AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sol",
+    "canonicalName": "Sol",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Compyle",
+    "canonicalName": "Compyle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "FinalDose",
+    "canonicalName": "FinalDose",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Redapto",
+    "canonicalName": "Redapto",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Helonic",
+    "canonicalName": "Helonic",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Aleph Lab",
+    "canonicalName": "Aleph Alpha",
+    "confidence": 0.7,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Agentic Fabriq",
+    "canonicalName": "Agentic Fabriq",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "LogosGuard",
+    "canonicalName": "LogosGuard",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Unsiloed AI",
+    "canonicalName": "Unsiloed AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SellRaze",
+    "canonicalName": "SellRaze",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Semble AI",
+    "canonicalName": "Scale AI",
+    "confidence": 0.706,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Flick",
+    "canonicalName": "Flick",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tell if AI",
+    "canonicalName": "Tell if AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Norra",
+    "canonicalName": "Norra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Soren",
+    "canonicalName": "Soren",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "The Context Company",
+    "canonicalName": "The Context Company",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Caddy",
+    "canonicalName": "Caddy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scoop",
+    "canonicalName": "Scoop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bolna AI",
+    "canonicalName": "Bolna AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nexus",
+    "canonicalName": "Nexus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zavo",
+    "canonicalName": "Zavo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Uplane",
+    "canonicalName": "Uplane",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lapis",
+    "canonicalName": "Lapis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mixy",
+    "canonicalName": "Mixy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Paloma",
+    "canonicalName": "Paloma",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "NOSO LABS",
+    "canonicalName": "NOSO LABS",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RowFlow",
+    "canonicalName": "RowFlow",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TectoAI",
+    "canonicalName": "TectoAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Modelence",
+    "canonicalName": "Modelence",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fleetline",
+    "canonicalName": "Fleetline",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CLODO",
+    "canonicalName": "CLODO",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Okibi",
+    "canonicalName": "Okibi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Reacher",
+    "canonicalName": "Reacher",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Certus AI",
+    "canonicalName": "Certus AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pally",
+    "canonicalName": "Pally",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pleom",
+    "canonicalName": "Pleom",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Altur",
+    "canonicalName": "Altur",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PARES AI",
+    "canonicalName": "PARES AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Maximal",
+    "canonicalName": "Maximal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OS3",
+    "canonicalName": "OS3",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Alara",
+    "canonicalName": "Alara",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Omnara",
+    "canonicalName": "Omnara",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Knowlify",
+    "canonicalName": "Knowlify",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Autosana",
+    "canonicalName": "Autosana",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Finto",
+    "canonicalName": "Finto",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Motives",
+    "canonicalName": "Motives",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Relling",
+    "canonicalName": "Relling",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TwentyTwo",
+    "canonicalName": "TwentyTwo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "VibeFlow",
+    "canonicalName": "VibeFlow",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Normal",
+    "canonicalName": "Normal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "GhostEye",
+    "canonicalName": "GhostEye",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Channel3",
+    "canonicalName": "Channel3",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Embedder",
+    "canonicalName": "Embedder",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Doe",
+    "canonicalName": "Doe",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Stellon Labs",
+    "canonicalName": "Stellon Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kestroll",
+    "canonicalName": "Kestroll",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tesora",
+    "canonicalName": "Tesora",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "DeepAware AI (Robotics Center of Silicon Valley)",
+    "canonicalName": "DeepAware AI (Robotics Center of Silicon Valley)",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Magnitude",
+    "canonicalName": "Magnitude",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nori",
+    "canonicalName": "Nori",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Frizzle",
+    "canonicalName": "Frizzle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Async",
+    "canonicalName": "Async",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lilac",
+    "canonicalName": "Lilac",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cyberdesk",
+    "canonicalName": "Cyberdesk",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wafer",
+    "canonicalName": "Wafer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Monarcha",
+    "canonicalName": "Monarcha",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Design Arena",
+    "canonicalName": "Design Arena",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "EffiGov",
+    "canonicalName": "EffiGov",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lark",
+    "canonicalName": "Lark",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Datafruit",
+    "canonicalName": "Datafruit",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lanesurf",
+    "canonicalName": "Lanesurf",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "truthsystems",
+    "canonicalName": "truthsystems",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Closera",
+    "canonicalName": "Closera",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Meteor",
+    "canonicalName": "Meteor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Adaptional",
+    "canonicalName": "Adaptional",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Prox",
+    "canonicalName": "Prox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Autonomous Technologies Group",
+    "canonicalName": "Autonomous Technologies Group",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Docket",
+    "canonicalName": "Docket",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sureform",
+    "canonicalName": "Sureform",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Godela",
+    "canonicalName": "Godela",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Blueshoe",
+    "canonicalName": "Blueshoe",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Text.ai",
+    "canonicalName": "Text.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "StarSling",
+    "canonicalName": "StarSling",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wavedash",
+    "canonicalName": "Wavedash",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cactus",
+    "canonicalName": "Cactus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Code Four",
+    "canonicalName": "Code Four",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pelica",
+    "canonicalName": "Pelica",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Moby Analytics",
+    "canonicalName": "Moby Analytics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mesmer",
+    "canonicalName": "Mesmer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Naïve",
+    "canonicalName": "Naïve",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kairos",
+    "canonicalName": "Kairos",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Orchid",
+    "canonicalName": "Orchid",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bramante",
+    "canonicalName": "Bramante",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Boost Robotics",
+    "canonicalName": "Boost Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cartpole",
+    "canonicalName": "Cartpole",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Besimple AI",
+    "canonicalName": "Besimple AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Human Behavior",
+    "canonicalName": "Human Behavior",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "QualGent",
+    "canonicalName": "QualGent",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Theta",
+    "canonicalName": "Theta",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "IRBC",
+    "canonicalName": "IRBC",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anana",
+    "canonicalName": "Anana",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "throxy",
+    "canonicalName": "throxy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tegore",
+    "canonicalName": "Tegore",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tinfoil",
+    "canonicalName": "Tinfoil",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parsewise",
+    "canonicalName": "Parsewise",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kestral",
+    "canonicalName": "Kestral",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Units",
+    "canonicalName": "Units",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Hanji",
+    "canonicalName": "Hanji",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Clarm",
+    "canonicalName": "Clarm",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zeon Systems",
+    "canonicalName": "Zeon Systems",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Feyn",
+    "canonicalName": "Feyn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Acolite",
+    "canonicalName": "Acolite",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Synthio Labs",
+    "canonicalName": "Synthio Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Serafis",
+    "canonicalName": "Serafis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Golf",
+    "canonicalName": "Golf",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Frekil",
+    "canonicalName": "Frekil",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Blaxel",
+    "canonicalName": "Blaxel",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mentra",
+    "canonicalName": "Mentra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dex",
+    "canonicalName": "Dex",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Browser Use",
+    "canonicalName": "Browser Use",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TamLabs",
+    "canonicalName": "TamLabs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CopyCat",
+    "canonicalName": "Copy.ai",
+    "confidence": 0.714,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Woz",
+    "canonicalName": "Woz",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Proception Inc",
+    "canonicalName": "Proception Inc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pinch",
+    "canonicalName": "Pinch",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mastra",
+    "canonicalName": "Mastra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AfterQuery",
+    "canonicalName": "AfterQuery",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Artificial Societies",
+    "canonicalName": "Artificial Societies",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sennu AI",
+    "canonicalName": "Sennu AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Outlit",
+    "canonicalName": "Outlit",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Exla",
+    "canonicalName": "Exla",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Trata",
+    "canonicalName": "Trata",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Candor",
+    "canonicalName": "Candor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lucidic AI",
+    "canonicalName": "Lucidic AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mundo AI",
+    "canonicalName": "Mundo AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pluto",
+    "canonicalName": "Pluto",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lopus",
+    "canonicalName": "Lopus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Harbera",
+    "canonicalName": "Harbera",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pickle",
+    "canonicalName": "Pickle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Asteroid",
+    "canonicalName": "Asteroid",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Gale",
+    "canonicalName": "Gale",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HUD",
+    "canonicalName": "HUD",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cuckoo Labs",
+    "canonicalName": "Cuckoo Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mecha Health",
+    "canonicalName": "Mecha Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Osmosis",
+    "canonicalName": "Osmosis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Swerve",
+    "canonicalName": "Swerve",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Oki",
+    "canonicalName": "Oki",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cardamon",
+    "canonicalName": "Cardamon",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Maive",
+    "canonicalName": "Maive",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Caseflood.ai",
+    "canonicalName": "Caseflood.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Elip AI",
+    "canonicalName": "Elip AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "a0.dev",
+    "canonicalName": "a0.dev",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Toothy AI",
+    "canonicalName": "Together AI",
+    "confidence": 0.7,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Truffle AI",
+    "canonicalName": "Truffle AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Promptless",
+    "canonicalName": "Promptless",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scout",
+    "canonicalName": "Scout",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vocality Health",
+    "canonicalName": "Vocality Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dartboard",
+    "canonicalName": "Dartboard",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Alice.tech",
+    "canonicalName": "Alice.tech",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Praxim",
+    "canonicalName": "Praxim",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tweeks.io",
+    "canonicalName": "Tweeks.io",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Leaping AI",
+    "canonicalName": "Leaping AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vetnio",
+    "canonicalName": "Vetnio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Outship",
+    "canonicalName": "Outship",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Edexia",
+    "canonicalName": "Edexia",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Quantstruct",
+    "canonicalName": "Quantstruct",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HumanLayer",
+    "canonicalName": "HumanLayer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Freestyle",
+    "canonicalName": "Freestyle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Laminar",
+    "canonicalName": "Laminar",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Melder",
+    "canonicalName": "Melder",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Struct",
+    "canonicalName": "Struct",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Diffusion Studio",
+    "canonicalName": "Diffusion Studio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Innate",
+    "canonicalName": "Intel",
+    "confidence": 0.727,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Consus",
+    "canonicalName": "Consus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Moonshine",
+    "canonicalName": "Moonshine",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Abundant",
+    "canonicalName": "Abundant",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AutoComputer",
+    "canonicalName": "AutoComputer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "vly.ai",
+    "canonicalName": "vly.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pearson Labs",
+    "canonicalName": "Pearson Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Freebuff",
+    "canonicalName": "Freebuff",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Keye",
+    "canonicalName": "Keye",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RiskCube",
+    "canonicalName": "RiskCube",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "attimet",
+    "canonicalName": "attimet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Revyl",
+    "canonicalName": "Revyl",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Raycaster",
+    "canonicalName": "Raycaster",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Candle",
+    "canonicalName": "Candle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Galini",
+    "canonicalName": "Galini",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Riveter",
+    "canonicalName": "Riveter",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Onlook",
+    "canonicalName": "Onlook",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "DreamRP",
+    "canonicalName": "DreamRP",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Syntra",
+    "canonicalName": "Syntra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Arva AI",
+    "canonicalName": "Arva AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Affil.ai",
+    "canonicalName": "Affil.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Overlap",
+    "canonicalName": "Overlap",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Void",
+    "canonicalName": "Void",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anglera",
+    "canonicalName": "Anglera",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pipeshift",
+    "canonicalName": "Pipeshift",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vera Health",
+    "canonicalName": "Vera Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Keet",
+    "canonicalName": "Keet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Usul",
+    "canonicalName": "Usul",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Elayne",
+    "canonicalName": "Elayne",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rastro",
+    "canonicalName": "Rastro",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Quetzal",
+    "canonicalName": "Quetzal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Typa",
+    "canonicalName": "Typa",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Draft The Record",
+    "canonicalName": "Draft The Record",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Orca Client",
+    "canonicalName": "Orca Client",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Assembly HOA",
+    "canonicalName": "Assembly HOA",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "autarc",
+    "canonicalName": "autarc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Polymet",
+    "canonicalName": "Polymet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Propaya",
+    "canonicalName": "Propaya",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ZeroPath",
+    "canonicalName": "ZeroPath",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Handled",
+    "canonicalName": "Handled",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "YouShift",
+    "canonicalName": "YouShift",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Simple AI",
+    "canonicalName": "Scale AI",
+    "confidence": 0.706,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Sensei",
+    "canonicalName": "Sensei",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Presti AI",
+    "canonicalName": "Presti AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "The Forecasting Company",
+    "canonicalName": "The Forecasting Company",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Brighterway",
+    "canonicalName": "Brighterway",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Soff",
+    "canonicalName": "Soff",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parley",
+    "canonicalName": "Parley",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kura AI",
+    "canonicalName": "Kura AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mage Legal",
+    "canonicalName": "Mage Legal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Conductor Quantum",
+    "canonicalName": "Conductor Quantum",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Opslane",
+    "canonicalName": "Opslane",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "winfunc",
+    "canonicalName": "winfunc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Seals AI",
+    "canonicalName": "Scale AI",
+    "confidence": 0.75,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Drillbit",
+    "canonicalName": "Drillbit",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Redouble AI",
+    "canonicalName": "Redouble AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Planbase",
+    "canonicalName": "Planbase",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anara",
+    "canonicalName": "Anara",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Clearly AI",
+    "canonicalName": "Clearly AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Overstand Labs",
+    "canonicalName": "Overstand Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ontra Mobility",
+    "canonicalName": "Ontra Mobility",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Aluna",
+    "canonicalName": "Aluna",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Manaflow",
+    "canonicalName": "Manaflow",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anthrogen",
+    "canonicalName": "Anthrogen",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Benchify",
+    "canonicalName": "Benchify",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TaxGPT",
+    "canonicalName": "TaxGPT",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lighthouz AI",
+    "canonicalName": "Lighthouz AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Modus",
+    "canonicalName": "Modus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Plume",
+    "canonicalName": "Plume",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Gauge",
+    "canonicalName": "Gauge",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kenley",
+    "canonicalName": "Kenley",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tivara",
+    "canonicalName": "Tivara",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MinusX",
+    "canonicalName": "MinusX",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lore",
+    "canonicalName": "Lore",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parahelp",
+    "canonicalName": "Parahelp",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cruise",
+    "canonicalName": "Cruise",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Flock Safety",
+    "canonicalName": "Flock Safety",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AgileMD",
+    "canonicalName": "AgileMD",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tempo",
+    "canonicalName": "Tempo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PicnicAI",
+    "canonicalName": "PicnicAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MTailor",
+    "canonicalName": "MTailor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tracer",
+    "canonicalName": "Tracer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Amulet",
+    "canonicalName": "Amulet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Risklytics",
+    "canonicalName": "Risklytics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parasma",
+    "canonicalName": "Parasma",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Belvedir",
+    "canonicalName": "Belvedir",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Traverse",
+    "canonicalName": "Traverse",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Amika",
+    "canonicalName": "Amika",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Thesis",
+    "canonicalName": "Thesis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Allus AI",
+    "canonicalName": "Allus AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Velum Labs",
+    "canonicalName": "Velum Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Hyperspell",
+    "canonicalName": "Hyperspell",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Brickanta",
+    "canonicalName": "Brickanta",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spotlight Realty",
+    "canonicalName": "Spotlight Realty",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OnDeck AI",
+    "canonicalName": "OnDeck AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Theorem",
+    "canonicalName": "Theorem",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "mlop",
+    "canonicalName": "mlop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Photonium",
+    "canonicalName": "Photonium",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "The Robot Learning Company",
+    "canonicalName": "The Robot Learning Company",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kashikoi",
+    "canonicalName": "Kashikoi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Plexe",
+    "canonicalName": "Plexe",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nitrode",
+    "canonicalName": "Nitrode",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bezel",
+    "canonicalName": "Bezel",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Metreecs",
+    "canonicalName": "Metreecs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Matcha",
+    "canonicalName": "Matcha",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Archil",
+    "canonicalName": "Archil",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cartage",
+    "canonicalName": "Cartage",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "FINNY AI",
+    "canonicalName": "FINNY AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AutoPallet Robotics",
+    "canonicalName": "AutoPallet Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Storia AI",
+    "canonicalName": "Storia AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cloudglue",
+    "canonicalName": "Cloudglue",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Undermind",
+    "canonicalName": "Undermind",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ryse",
+    "canonicalName": "Ryse",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ocular AI",
+    "canonicalName": "Ocular AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Preloop",
+    "canonicalName": "Preloop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ellipsis",
+    "canonicalName": "Ellipsis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Simplex",
+    "canonicalName": "Simplex",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Andon Labs",
+    "canonicalName": "Andon Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Andromeda Surgical",
+    "canonicalName": "Andromeda Surgical",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Trainy",
+    "canonicalName": "Trainy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rimward",
+    "canonicalName": "Rimward",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Guac",
+    "canonicalName": "Guac",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Empirical Health",
+    "canonicalName": "Empirical Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Numen",
+    "canonicalName": "Numen",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Subsets",
+    "canonicalName": "Subsets",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Casca",
+    "canonicalName": "Casca",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PropRise",
+    "canonicalName": "PropRise",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Persist AI",
+    "canonicalName": "Persist AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Diffuse Bio",
+    "canonicalName": "Diffuse Bio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CombineHealth",
+    "canonicalName": "CombineHealth",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Boundary",
+    "canonicalName": "Boundary",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "222",
+    "canonicalName": "222",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "1stCollab",
+    "canonicalName": "1stCollab",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "DataSuite",
+    "canonicalName": "DataSuite",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cosine",
+    "canonicalName": "Cosine",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scanbase",
+    "canonicalName": "Scanbase",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PoplarML",
+    "canonicalName": "PoplarML",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Polymath Robotics",
+    "canonicalName": "Polymath Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Coverage Cat",
+    "canonicalName": "Coverage Cat",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Delfino AI",
+    "canonicalName": "Delfino AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TypeLess",
+    "canonicalName": "TypeLess",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lamin",
+    "canonicalName": "Lamin",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Artemis Search",
+    "canonicalName": "Artemis Search",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fini",
+    "canonicalName": "Fini",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Provision",
+    "canonicalName": "Provision",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "NuMind",
+    "canonicalName": "NuMind",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Birch Biosciences",
+    "canonicalName": "Birch Biosciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "GoJom",
+    "canonicalName": "GoJom",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spade",
+    "canonicalName": "Spade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PINA",
+    "canonicalName": "PINA",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Strong Compute",
+    "canonicalName": "Strong Compute",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "voize",
+    "canonicalName": "voize",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Toko",
+    "canonicalName": "Toko",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RedBrick AI",
+    "canonicalName": "RedBrick AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Axis",
+    "canonicalName": "Axis",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "LanceDB",
+    "canonicalName": "LanceDB",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lexter.ai",
+    "canonicalName": "Lexter.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cerebrium",
+    "canonicalName": "Cerebras",
+    "confidence": 0.706,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Fintelite",
+    "canonicalName": "Fintelite",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bobidi",
+    "canonicalName": "Bobidi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Invert",
+    "canonicalName": "Invert",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dynamo AI",
+    "canonicalName": "Dynamo AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nyckel",
+    "canonicalName": "Nyckel",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Momento",
+    "canonicalName": "Momento",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Starling",
+    "canonicalName": "Starling",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Safer Management",
+    "canonicalName": "Safer Management",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lightly",
+    "canonicalName": "Lightly",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Medium Biosciences",
+    "canonicalName": "Medium Biosciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CellChorus",
+    "canonicalName": "CellChorus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Baubap",
+    "canonicalName": "Baubap",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vibe Kanban",
+    "canonicalName": "Vibe Kanban",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Waterplan",
+    "canonicalName": "Waterplan",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mach9",
+    "canonicalName": "Mach9",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Directed Edge",
+    "canonicalName": "Directed Edge",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Evidently AI",
+    "canonicalName": "Evidently AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Protex AI",
+    "canonicalName": "Protex AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MindFi",
+    "canonicalName": "MindFi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cero",
+    "canonicalName": "Cero",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Jovian",
+    "canonicalName": "Jovian",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Concord Materials",
+    "canonicalName": "Concord Materials",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mindstate Design Labs",
+    "canonicalName": "Mindstate Design Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Slope",
+    "canonicalName": "Slope",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Openlayer",
+    "canonicalName": "Openlayer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mystic",
+    "canonicalName": "Mystic",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Simplify",
+    "canonicalName": "Simplify",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Expent Inc",
+    "canonicalName": "Expent Inc",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Encord",
+    "canonicalName": "Encord",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Clau",
+    "canonicalName": "Clau",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Taktile",
+    "canonicalName": "Taktile",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Blissway",
+    "canonicalName": "Blissway",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Hypotenuse AI",
+    "canonicalName": "Hypotenuse AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Blue Onion",
+    "canonicalName": "Blue Onion",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Roboflow",
+    "canonicalName": "Roboflow",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SPATE",
+    "canonicalName": "SPATE",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "64x Bio",
+    "canonicalName": "64x Bio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Swayable",
+    "canonicalName": "Swayable",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tilt (f.k.a. Delphia)",
+    "canonicalName": "Tilt (f.k.a. Delphia)",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Observant AI",
+    "canonicalName": "Observant AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Proven Group",
+    "canonicalName": "Proven Group",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sourceress",
+    "canonicalName": "Sourceress",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cairns Health",
+    "canonicalName": "Cairns Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Darmiyan",
+    "canonicalName": "Darmiyan",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nimble",
+    "canonicalName": "Nimble",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bountiful",
+    "canonicalName": "Bountiful",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Atmo",
+    "canonicalName": "Atmo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Oda",
+    "canonicalName": "Oda",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "adyn",
+    "canonicalName": "adyn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PostEra",
+    "canonicalName": "PostEra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Handoff",
+    "canonicalName": "Handoff",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MindsDB",
+    "canonicalName": "MindsDB",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Abalone Bio",
+    "canonicalName": "Abalone Bio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Deepnote",
+    "canonicalName": "Deepnote",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PredictLeads",
+    "canonicalName": "PredictLeads",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rosebud AI",
+    "canonicalName": "Rosebud AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Soteris",
+    "canonicalName": "Soteris",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TRM Labs",
+    "canonicalName": "TRM Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Short Story",
+    "canonicalName": "Short Story",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Shiru",
+    "canonicalName": "Shiru",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Autodial prev Qwest",
+    "canonicalName": "Autodial prev Qwest",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sapling.ai",
+    "canonicalName": "Sapling.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Relativity Space",
+    "canonicalName": "Relativity Space",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Revl",
+    "canonicalName": "Revl",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sift",
+    "canonicalName": "Sift",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SigOpt",
+    "canonicalName": "SigOpt",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Yhat",
+    "canonicalName": "Yhat",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Paperspace",
+    "canonicalName": "Paperspace",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pachyderm",
+    "canonicalName": "Pachyderm",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pomello",
+    "canonicalName": "Pomello",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tule",
+    "canonicalName": "Tule",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Liftigniter",
+    "canonicalName": "Liftigniter",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "BitPatrol",
+    "canonicalName": "BitPatrol",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Catamaran",
+    "canonicalName": "Catamaran",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HypaHub",
+    "canonicalName": "HypaHub",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HomeRoom",
+    "canonicalName": "HomeRoom",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sleek",
+    "canonicalName": "Sleek",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PipeBio",
+    "canonicalName": "PipeBio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Promoted.ai",
+    "canonicalName": "Promoted.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HyperGlue",
+    "canonicalName": "HyperGlue",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Aquarium Learning",
+    "canonicalName": "Aquarium Learning",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Humanloop",
+    "canonicalName": "Humanloop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bandit ML",
+    "canonicalName": "Bandit ML",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Shelf Engine",
+    "canonicalName": "Shelf Engine",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Searchlight",
+    "canonicalName": "Searchlight",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Phiar",
+    "canonicalName": "Phiar",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Jido Maps",
+    "canonicalName": "Jido Maps",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Edwin",
+    "canonicalName": "Edwin",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Headstart",
+    "canonicalName": "Headstart",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PowerX",
+    "canonicalName": "PowerX",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Replicate",
+    "canonicalName": "Replit",
+    "confidence": 0.8,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "CrowdAI",
+    "canonicalName": "CrowdAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Chaos Genius",
+    "canonicalName": "Chaos Genius",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "NeoWize",
+    "canonicalName": "NeoWize",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AXDRAFT",
+    "canonicalName": "AXDRAFT",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pachama",
+    "canonicalName": "Pachama",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pulpix",
+    "canonicalName": "Pulpix",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Standard Cyborg",
+    "canonicalName": "Standard Cyborg",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SalesSift",
+    "canonicalName": "SalesSift",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "supercontrast",
+    "canonicalName": "supercontrast",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zeroframe",
+    "canonicalName": "Zeroframe",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "K-Scale Labs",
+    "canonicalName": "K-Scale Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "GreenTally",
+    "canonicalName": "GreenTally",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Luca",
+    "canonicalName": "Luca",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CAPSULE",
+    "canonicalName": "CAPSULE",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lavo Life Sciences",
+    "canonicalName": "Lavo Life Sciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Flike",
+    "canonicalName": "Flike",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Marft",
+    "canonicalName": "Marft",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ploomber",
+    "canonicalName": "Ploomber",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lifecast",
+    "canonicalName": "Lifecast",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cherry Recommends",
+    "canonicalName": "Cherry Recommends",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spoken",
+    "canonicalName": "Spoken",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "outloud.ai",
+    "canonicalName": "outloud.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lariat Data",
+    "canonicalName": "Lariat Data",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Milk Video",
+    "canonicalName": "Milk Video",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Invoid",
+    "canonicalName": "Invoid",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SBX Robotics",
+    "canonicalName": "SBX Robotics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Quell",
+    "canonicalName": "Quell",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Intelligent",
+    "canonicalName": "Intelligent",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Voicery",
+    "canonicalName": "Voicery",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vathys",
+    "canonicalName": "Vathys",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Reverie Labs",
+    "canonicalName": "Reverie Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "FloydHub",
+    "canonicalName": "FloydHub",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Entry",
+    "canonicalName": "Entry",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cowlar",
+    "canonicalName": "Cowlar",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zumo Labs",
+    "canonicalName": "Zumo Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "SprintAI",
+    "canonicalName": "SprintAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Trident Bioscience",
+    "canonicalName": "Trident Bioscience",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Clayboard",
+    "canonicalName": "Clayboard",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Orbiter",
+    "canonicalName": "Writer",
+    "confidence": 0.769,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Dashblock",
+    "canonicalName": "Dashblock",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spiral Genetics",
+    "canonicalName": "Spiral Genetics",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Basilica",
+    "canonicalName": "Basilica",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Focal Systems",
+    "canonicalName": "Focal Systems",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Numerion Labs",
+    "canonicalName": "Numerion Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Edviro",
+    "canonicalName": "Edviro",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Rasyn",
+    "canonicalName": "Rasyn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Expanse",
+    "canonicalName": "Expanse",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tensr",
+    "canonicalName": "Tensr",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Flywheel AI",
+    "canonicalName": "Flywheel AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Induction Labs",
+    "canonicalName": "Induction Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ligo Biosciences",
+    "canonicalName": "Ligo Biosciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Automorphic",
+    "canonicalName": "Automorphic",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cedana",
+    "canonicalName": "Cedana",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cerrion",
+    "canonicalName": "Cerrion",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Biodock",
+    "canonicalName": "Biodock",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Anima",
+    "canonicalName": "Anima",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mindee",
+    "canonicalName": "Mindee",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nextera Robotics | DIDGE.ai",
+    "canonicalName": "Nextera Robotics | DIDGE.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Activeloop",
+    "canonicalName": "Activeloop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Macromoltek",
+    "canonicalName": "Macromoltek",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spellbrush",
+    "canonicalName": "Spellbrush",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "D-ID",
+    "canonicalName": "D-ID",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Handl",
+    "canonicalName": "Handl",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Traces",
+    "canonicalName": "Traces",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Overview",
+    "canonicalName": "Overview",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Netomi",
+    "canonicalName": "Netomi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Segments.ai",
+    "canonicalName": "Segments.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sepsis Scout",
+    "canonicalName": "Sepsis Scout",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Whirlscape",
+    "canonicalName": "Whirlscape",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Quadrant Eye",
+    "canonicalName": "Quadrant Eye",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AudioFocus",
+    "canonicalName": "AudioFocus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lakonia",
+    "canonicalName": "Lakonia",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Onyx",
+    "canonicalName": "Onyx",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Compose.ai",
+    "canonicalName": "Copy.ai",
+    "confidence": 0.706,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "RankScience",
+    "canonicalName": "RankScience",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Flowbot",
+    "canonicalName": "Flowbot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wit.ai",
+    "canonicalName": "Wit.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Plasticity",
+    "canonicalName": "Plasticity",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ScopeAI",
+    "canonicalName": "ScopeAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Shipamax",
+    "canonicalName": "Shipamax",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kraftful",
+    "canonicalName": "Kraftful",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Guggy",
+    "canonicalName": "Guggy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mosaix.ai",
+    "canonicalName": "Mosaix.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Docucharm",
+    "canonicalName": "Docucharm",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MixerBox",
+    "canonicalName": "MixerBox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Almanac",
+    "canonicalName": "Almanac",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Palette",
+    "canonicalName": "Palette",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ritivel",
+    "canonicalName": "Ritivel",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Waddle Labs",
+    "canonicalName": "Waddle Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Specific Labs",
+    "canonicalName": "Specific Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Velvet",
+    "canonicalName": "Velvet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Absurd",
+    "canonicalName": "Absurd",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Expected Parrot",
+    "canonicalName": "Expected Parrot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pixley AI",
+    "canonicalName": "Pixley AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Koyal",
+    "canonicalName": "Koyal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cohesive",
+    "canonicalName": "Cohere",
+    "confidence": 0.714,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Paper Instruments",
+    "canonicalName": "Paper Instruments",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Auctor",
+    "canonicalName": "Auctor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "assistant-ui",
+    "canonicalName": "assistant-ui",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "TrainLoop",
+    "canonicalName": "TrainLoop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wildcard",
+    "canonicalName": "Wildcard",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Permitify",
+    "canonicalName": "Permitify",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Calltree",
+    "canonicalName": "Calltree",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Confident AI",
+    "canonicalName": "Confident AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tergle",
+    "canonicalName": "Tergle",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Trava",
+    "canonicalName": "Trava",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "awen",
+    "canonicalName": "awen",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dollyglot",
+    "canonicalName": "Dollyglot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "x1",
+    "canonicalName": "x1",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ISSEN",
+    "canonicalName": "ISSEN",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Reticular",
+    "canonicalName": "Reticular",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Endstack",
+    "canonicalName": "Endstack",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "BrowserOS",
+    "canonicalName": "BrowserOS",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Henry",
+    "canonicalName": "Henry",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "RentFlow",
+    "canonicalName": "RentFlow",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Voker",
+    "canonicalName": "Voker",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Argil",
+    "canonicalName": "Argil",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dataleap",
+    "canonicalName": "Dataleap",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Emergent",
+    "canonicalName": "Emergent",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MagiCode",
+    "canonicalName": "MagiCode",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Saturn",
+    "canonicalName": "Saturn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "camfer",
+    "canonicalName": "camfer",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scape",
+    "canonicalName": "Scape",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Zuni",
+    "canonicalName": "Zuni",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ideate.xyz",
+    "canonicalName": "ideate.xyz",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Unsloth AI",
+    "canonicalName": "Unsloth AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mem0",
+    "canonicalName": "Mem0",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mathos",
+    "canonicalName": "Mathos",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Senso",
+    "canonicalName": "Senso",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Marblism",
+    "canonicalName": "Marblism",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Shepherd",
+    "canonicalName": "Shepherd",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Brainbase Labs",
+    "canonicalName": "Brainbase Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "HeartByte",
+    "canonicalName": "HeartByte",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Overeasy",
+    "canonicalName": "Overeasy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Open",
+    "canonicalName": "OpenAI",
+    "confidence": 0.9,
+    "source": "Y Combinator",
+    "method": "normalization"
+  },
+  {
+    "rawName": "Vibrant Labs",
+    "canonicalName": "Vibrant Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PromptArmor",
+    "canonicalName": "PromptArmor",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Meticulate",
+    "canonicalName": "Meticulate",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OneGrep",
+    "canonicalName": "OneGrep",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ROE",
+    "canonicalName": "ROE",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Keystroke",
+    "canonicalName": "Keystroke",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kabilah",
+    "canonicalName": "Kabilah",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Duckie",
+    "canonicalName": "Duckie",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Legora",
+    "canonicalName": "Legora",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Morph",
+    "canonicalName": "Morph",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Webhound",
+    "canonicalName": "Webhound",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fiber AI",
+    "canonicalName": "Fiber AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Inventive AI",
+    "canonicalName": "Inventive AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "sudocode",
+    "canonicalName": "sudocode",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "VectorShift",
+    "canonicalName": "VectorShift",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Flint",
+    "canonicalName": "Flint",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Khoj",
+    "canonicalName": "Khoj",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Glade",
+    "canonicalName": "Glade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MediSearch",
+    "canonicalName": "MediSearch",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Maven Bio",
+    "canonicalName": "Maven Bio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "VetRec",
+    "canonicalName": "VetRec",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Arcimus",
+    "canonicalName": "Arcimus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parea",
+    "canonicalName": "Parea",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spine AI",
+    "canonicalName": "Spine AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CORE",
+    "canonicalName": "CORE",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Magic Loops",
+    "canonicalName": "Magic Loops",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Accend",
+    "canonicalName": "Accend",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Reworkd",
+    "canonicalName": "Reworkd",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "kapa.ai",
+    "canonicalName": "kapa.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pando Bioscience",
+    "canonicalName": "Pando Bioscience",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "LiteLLM",
+    "canonicalName": "LiteLLM",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lightski",
+    "canonicalName": "Lightski",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Kyber",
+    "canonicalName": "Kyber",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vector",
+    "canonicalName": "Vector",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Verata",
+    "canonicalName": "Verata",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Berry",
+    "canonicalName": "Berry",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Decohere",
+    "canonicalName": "Cohere",
+    "confidence": 0.714,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Coldreach",
+    "canonicalName": "Coldreach",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Retape",
+    "canonicalName": "Retape",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Clueso",
+    "canonicalName": "Clueso",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sherloq",
+    "canonicalName": "Sherloq",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Truewind",
+    "canonicalName": "Truewind",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ShortLoop",
+    "canonicalName": "ShortLoop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wild Moose",
+    "canonicalName": "Wild Moose",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Velos",
+    "canonicalName": "Velos",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Iliad",
+    "canonicalName": "Iliad",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Floworks",
+    "canonicalName": "Floworks",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dream3D",
+    "canonicalName": "Dream3D",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dataglade",
+    "canonicalName": "Dataglade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Salient",
+    "canonicalName": "Salient",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Credal.ai",
+    "canonicalName": "Credal.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Syncly",
+    "canonicalName": "Syncly",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sameday",
+    "canonicalName": "Sameday",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Chima",
+    "canonicalName": "Chroma",
+    "confidence": 0.727,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Findly",
+    "canonicalName": "Findly",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Quinn",
+    "canonicalName": "Quinn",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Maya Labs",
+    "canonicalName": "Maya Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Alphawatch AI",
+    "canonicalName": "Alphawatch AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Namecard.ai",
+    "canonicalName": "Namecard.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Apply Design",
+    "canonicalName": "Apply Design",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Juicebox",
+    "canonicalName": "Juicebox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Midplane",
+    "canonicalName": "Midplane",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Boundo",
+    "canonicalName": "Boundo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Wolfia",
+    "canonicalName": "Wolfia",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Layerup",
+    "canonicalName": "Layerup",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Poly",
+    "canonicalName": "Poly",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MSPilot",
+    "canonicalName": "MSPilot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "GovDash",
+    "canonicalName": "GovDash",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Humand",
+    "canonicalName": "Humand",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Top Road",
+    "canonicalName": "Top Road",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dart",
+    "canonicalName": "Dart",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Armilla AI",
+    "canonicalName": "Armilla AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Ankr Health",
+    "canonicalName": "Ankr Health",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PromptLoop",
+    "canonicalName": "PromptLoop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Strac",
+    "canonicalName": "Strac",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Andi",
+    "canonicalName": "Andi",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Output Biosciences",
+    "canonicalName": "Output Biosciences",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Writesonic",
+    "canonicalName": "Writesonic",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Spark Studio",
+    "canonicalName": "Spark Studio",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "CoLoop",
+    "canonicalName": "CoLoop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sequin",
+    "canonicalName": "Sequin",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Scispot",
+    "canonicalName": "Scispot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "WarpBuild",
+    "canonicalName": "WarpBuild",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Tavus",
+    "canonicalName": "Tavus",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "MobileBoost",
+    "canonicalName": "MobileBoost",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Affogato AI",
+    "canonicalName": "Affogato AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Potion",
+    "canonicalName": "Potion",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "ZOKO",
+    "canonicalName": "ZOKO",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Avocado",
+    "canonicalName": "Avocado",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Pibit.ai",
+    "canonicalName": "Pibit.ai",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "arnata",
+    "canonicalName": "arnata",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Draftwise",
+    "canonicalName": "Draftwise",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "inFeedo AI",
+    "canonicalName": "inFeedo AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "LemonBox",
+    "canonicalName": "LemonBox",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Leena AI",
+    "canonicalName": "Leonardo AI",
+    "confidence": 0.737,
+    "source": "Y Combinator",
+    "method": "fuzzy_low"
+  },
+  {
+    "rawName": "Orangewood Labs",
+    "canonicalName": "Orangewood Labs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Jasper.ai",
+    "canonicalName": "Jasper AI",
+    "confidence": 0.9,
+    "source": "Y Combinator",
+    "method": "normalization"
+  },
+  {
+    "rawName": "Skypher",
+    "canonicalName": "Skypher",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Photoroom",
+    "canonicalName": "Photoroom",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Operator.io",
+    "canonicalName": "Operator.io",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Letterdrop",
+    "canonicalName": "Letterdrop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Taskade",
+    "canonicalName": "Taskade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Remade",
+    "canonicalName": "Remade",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Arcane",
+    "canonicalName": "Arcane",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "FlowiseAI",
+    "canonicalName": "FlowiseAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Inari",
+    "canonicalName": "Inari",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Chatter",
+    "canonicalName": "Chatter",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Persana AI",
+    "canonicalName": "Persana AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vocode",
+    "canonicalName": "Vocode",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "DAGWorks Inc.",
+    "canonicalName": "DAGWorks Inc.",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "PlayAI",
+    "canonicalName": "PlayAI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Booth AI",
+    "canonicalName": "Booth AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "EzDubs",
+    "canonicalName": "EzDubs",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Langfuse",
+    "canonicalName": "Langfuse",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Outerbase",
+    "canonicalName": "Outerbase",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OfOne",
+    "canonicalName": "OfOne",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mulligan",
+    "canonicalName": "Mulligan",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Traceloop",
+    "canonicalName": "Traceloop",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Cardinal",
+    "canonicalName": "Cardinal",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Monterey AI",
+    "canonicalName": "Monterey AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dioptra",
+    "canonicalName": "Dioptra",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Bytebot",
+    "canonicalName": "Bytebot",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Typedream",
+    "canonicalName": "Typedream",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Allure Systems",
+    "canonicalName": "Allure Systems",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lumona",
+    "canonicalName": "Lumona",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Abel",
+    "canonicalName": "Abel",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Vango AI",
+    "canonicalName": "Vango AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Synch",
+    "canonicalName": "Synch",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Lifelike",
+    "canonicalName": "Lifelike",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Remy",
+    "canonicalName": "Remy",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Fabius",
+    "canonicalName": "Fabius",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Echo",
+    "canonicalName": "Echo",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Magicflow 𐂂",
+    "canonicalName": "Magicflow 𐂂",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Neptyne",
+    "canonicalName": "Neptyne",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "OpenSight",
+    "canonicalName": "OpenSight",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Parabolic",
+    "canonicalName": "Parabolic",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Indexical",
+    "canonicalName": "Indexical",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Sonnet",
+    "canonicalName": "Sonnet",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Phind",
+    "canonicalName": "Phind",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Superpowered AI",
+    "canonicalName": "Superpowered AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Penguin AI",
+    "canonicalName": "Penguin AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Dialect",
+    "canonicalName": "Dialect",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Mercator",
+    "canonicalName": "Mercator",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Nophin",
+    "canonicalName": "Nophin",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Revery AI",
+    "canonicalName": "Revery AI",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "AI.Fashion",
+    "canonicalName": "AI.Fashion",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Social Construct",
+    "canonicalName": "Social Construct",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  },
+  {
+    "rawName": "Playground",
+    "canonicalName": "Playground",
+    "confidence": 0.0,
+    "source": "Y Combinator",
+    "method": "unresolved"
+  }
+]

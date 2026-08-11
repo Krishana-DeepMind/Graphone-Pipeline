@@ -1,0 +1,42 @@
+{
+  "startups": [
+    "OpenAI", "Anthropic", "Google DeepMind", "Meta AI", "Mistral AI",
+    "Cohere", "Stability AI", "Hugging Face", "Runway", "Scale AI",
+    "Databricks", "Anyscale", "Weights & Biases", "LangChain", "Pinecone",
+    "Weaviate", "Qdrant", "Chroma", "Together AI", "Perplexity AI",
+    "Inflection AI", "Character AI", "Adept AI", "Aleph Alpha", "AI21 Labs",
+    "Jasper AI", "Copy.ai", "Writer", "Grammarly", "DeepL",
+    "Midjourney", "Leonardo AI", "DALL-E", "Suno", "ElevenLabs",
+    "Synthesia", "Descript", "Notion AI", "Vercel", "Replit",
+    "GitHub Copilot", "Cursor", "Tabnine", "Codeium", "Amazon CodeWhisperer",
+    "Nvidia", "AMD", "Intel", "Cerebras", "Groq"
+  ],
+  "aliases": {
+    "OpenAI, Inc.": "OpenAI",
+    "Open AI": "OpenAI",
+    "openai": "OpenAI",
+    "Google DeepMind": "Google DeepMind",
+    "DeepMind": "Google DeepMind",
+    "deep mind": "Google DeepMind",
+    "Meta AI": "Meta AI",
+    "Meta Platforms": "Meta AI",
+    "Facebook AI": "Meta AI",
+    "meta": "Meta AI",
+    "Anthropic PBC": "Anthropic",
+    "HuggingFace": "Hugging Face",
+    "Hugging Face Inc": "Hugging Face",
+    "huggingface": "Hugging Face",
+    "NVIDIA": "Nvidia",
+    "NVIDIA Corporation": "Nvidia",
+    "nvidia": "Nvidia",
+    "Stability.ai": "Stability AI",
+    "stability ai": "Stability AI",
+    "Weights and Biases": "Weights & Biases",
+    "W&B": "Weights & Biases",
+    "wandb": "Weights & Biases",
+    "Perplexity": "Perplexity AI",
+    "perplexity.ai": "Perplexity AI",
+    "Character.ai": "Character AI",
+    "character.ai": "Character AI"
+  }
+}

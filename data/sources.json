@@ -1,0 +1,102 @@
+{
+  "scraping_sources": {
+    "startups": [
+      {
+        "name": "Wellfound",
+        "url": "https://wellfound.com/startups/artificial-intelligence",
+        "type": "html",
+        "paginated": true
+      },
+      {
+        "name": "F6S",
+        "url": "https://www.f6s.com/companies/ai/co",
+        "type": "html",
+        "paginated": true
+      },
+      {
+        "name": "Y Combinator",
+        "url": "https://api.ycombinator.com/v0.1/companies?tags=Artificial+Intelligence",
+        "type": "api_json",
+        "paginated": true
+      }
+    ],
+    "products": [
+      {
+        "name": "ThereIsAnAIForThat",
+        "url": "https://theresanaiforthat.com/alphabetical/",
+        "type": "html",
+        "paginated": true
+      },
+      {
+        "name": "Futurepedia",
+        "url": "https://www.futurepedia.io/ai-tools",
+        "type": "html",
+        "paginated": true
+      },
+      {
+        "name": "AlternativeTo",
+        "url": "https://alternativeto.net/category/ai-tools/",
+        "type": "html",
+        "paginated": true
+      }
+    ],
+    "research_papers": [
+      {
+        "name": "Arxiv",
+        "url": "http://export.arxiv.org/api/query",
+        "type": "api_xml",
+        "categories": ["cs.AI", "cs.LG", "cs.CL", "cs.CV", "cs.NE"]
+      },
+      {
+        "name": "PapersWithCode",
+        "url": "https://paperswithcode.com/api/v1/papers/",
+        "type": "api_json",
+        "paginated": true
+      }
+    ],
+    "news": [
+      {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "type": "rss"
+      },
+      {
+        "name": "VentureBeat AI",
+        "url": "https://venturebeat.com/category/ai/feed/",
+        "type": "rss"
+      },
+      {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "type": "rss"
+      },
+      {
+        "name": "Ars Technica AI",
+        "url": "https://feeds.arstechnica.com/arstechnica/ai",
+        "type": "rss"
+      },
+      {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+        "type": "html"
+      }
+    ],
+    "jobs": [
+      {
+        "name": "RemoteOK",
+        "url": "https://remoteok.com/api",
+        "type": "api_json"
+      },
+      {
+        "name": "Hacker News",
+        "url": "https://hn.algolia.com/api/v1/search_by_date",
+        "type": "api_json"
+      },
+      {
+        "name": "AI-Jobs.net",
+        "url": "https://ai-jobs.net/",
+        "type": "html"
+      }
+    ]
+  }
+}

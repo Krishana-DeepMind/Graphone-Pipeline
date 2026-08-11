@@ -85,11 +85,11 @@ class StartupScraper(BaseScraper):
                             "content": {
                                 "entityName": company.get("name", ""),
                                 "data": {
-                                    "description": company.get("one_liner", ""),
-                                    "location": company.get("location", ""),
+                                    "description": company.get("oneLiner", ""),
+                                    "location": ", ".join(company.get("locations", [])),
                                     "website": company.get("website", ""),
                                     "founded": company.get("batch", ""),
-                                    "employeeCount": company.get("team_size", None),
+                                    "employeeCount": company.get("teamSize", None),
                                     "status": company.get("status", ""),
                                 }
                             },
